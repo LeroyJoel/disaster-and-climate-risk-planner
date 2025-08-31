@@ -1,0 +1,24 @@
+[project]
+name = "disaster_climate_riskplanner"
+version = "0.1.0"
+description = "disaster_climate_riskPlanner using crewAI"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "crewai>=0.152.0",
+    "google-generativeai>=0.3.0"
+]
+
+[project.scripts]
+disaster_climate_riskplanner = "disaster_climate_riskplanner.main:run"
+run_crew = "disaster_climate_riskplanner.main:run"
+train = "disaster_climate_riskplanner.main:train"
+replay = "disaster_climate_riskplanner.main:replay"
+test = "disaster_climate_riskplanner.main:test"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.crewai]
+type = "crew"

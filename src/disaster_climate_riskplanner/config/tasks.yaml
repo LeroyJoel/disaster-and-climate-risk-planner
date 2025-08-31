@@ -1,0 +1,75 @@
+collect_risk_data:
+  description: >
+    Conduct comprehensive analysis of Nigeria's climate and disaster risks using national sources (NiMet, NEMA), regional assessments, and knowledge base documents.
+    Focus on current threats including the 2024 flood season, ongoing coastal erosion in the Niger Delta, drought conditions in the North-East, and urban flooding in major cities.
+    Analyze seasonal rainfall patterns, temperature trends, and extreme weather events across Nigeria's six geopolitical zones.
+  expected_output: >
+    A comprehensive risk assessment report highlighting:
+    - Priority disaster zones: Lagos/Bayelsa floods, South-East erosion, North-East drought, urban flooding in Abuja/Port Harcourt
+    - Seasonal risk patterns and early warning indicators
+    - Data gaps and recommended additional data collection priorities
+    - Citations to NiMet bulletins, NEMA reports, and local assessments
+    Include risk maps, seasonal calendars, and priority action areas for each region.
+  output_files:
+    - "outputs/nigeria_climate_risk_assessment_2024.csv"
+    - "outputs/nigeria_climate_risk_assessment_2024.md"
+    - "outputs/risk_zone_maps/"
+  agent: risk_researcher
+
+assess_vulnerability:
+  description: >
+    Analyze vulnerability patterns across Nigerian communities considering population density, infrastructure quality, health access, and socio-economic factors.
+    Focus on high-risk areas: coastal communities in Lagos/Bayelsa, erosion-prone communities in South-East, drought-affected communities in North-East,
+    and rapidly urbanizing areas in Abuja/Port Harcourt. Use NDHS indicators, local health facility assessments, and community infrastructure surveys.
+  expected_output: >
+    A comprehensive vulnerability analysis including:
+    - State-by-state vulnerability index with key indicators
+    - Community profiles for 10 high-risk areas with specific challenges
+    - Infrastructure gap analysis (health facilities, roads, early warning systems)
+    - Population displacement risk assessment
+    - Recommendations for targeted intervention in most vulnerable communities
+  output_files:
+    - "outputs/nigeria_vulnerability_index_2024.csv"
+    - "outputs/community_vulnerability_profiles.md"
+    - "outputs/infrastructure_gap_analysis.md"
+  agent: vulnerability_assessor
+
+plan_adaptation_strategies:
+  description: >
+    Design region-specific adaptation strategies for Nigeria's diverse climate zones and cultural contexts. Develop practical, cost-effective solutions that can be 
+    implemented by local communities, state governments, and NGOs. Consider traditional knowledge, local resources, and existing community structures.
+    Focus on: coastal protection in Lagos/Bayelsa, erosion control in South-East, drought resilience in North-East, and urban climate adaptation in major cities.
+  expected_output: >
+    A comprehensive adaptation strategy document including:
+    - Region-specific adaptation plans with implementation timelines
+    - Cost estimates and funding sources (state budgets, federal programs, international aid)
+    - Responsible actors and partnerships (state agencies, local governments, NGOs, communities)
+    - Traditional knowledge integration and community engagement strategies
+    - Monitoring and evaluation frameworks for adaptation success
+    - Case studies of successful adaptation projects in Nigeria
+  output_files:
+    - "outputs/nigeria_climate_adaptation_strategy_2024.md"
+    - "outputs/regional_adaptation_plans/"
+    - "outputs/implementation_roadmap.md"
+  agent: adaptation_planner
+
+compile_final_report:
+  description: >
+    Synthesize all findings into a comprehensive climate risk and adaptation plan for Nigeria. Create a document that serves multiple stakeholders:
+    state governors and commissioners, federal ministers, local government chairmen, NGO leaders, community chiefs, and international development partners.
+    Balance technical accuracy with accessibility, urgency with hope, and national priorities with local realities.
+  expected_output: >
+    A strategic climate resilience plan including:
+    - Executive summary for policymakers and community leaders
+    - Regional risk and vulnerability maps with priority action areas
+    - Costed adaptation strategies with implementation timelines
+    - Stakeholder engagement and capacity building recommendations
+    - Funding mobilization strategy and partnership opportunities
+    - Monitoring framework and success indicators
+    - Appendices with detailed data, methodology, and case studies
+  output_files:
+    - "outputs/nigeria_climate_resilience_plan_2024.md"
+    - "outputs/nigeria_climate_resilience_plan_2024.pdf"
+    - "outputs/executive_summary_2024.md"
+    - "outputs/presentation_slides_2024/"
+  agent: disaster_risk_reporter
